@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecommerce Store</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>ShopEasy</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="slider">
+<img id="slideImg" src="https://picsum.photos/1200/400?1">
+</div>
+
+</section>
+
+
+<section class="controls">
+
+<input type="text" id="searchInput" placeholder="Search products...">
+
+<select id="categoryFilter">
+<option value="all">All Categories</option>
+<option value="electronics">Electronics</option>
+<option value="jewelery">Jewelery</option>
+<option value="men's clothing">Men</option>
+<option value="women's clothing">Women</option>
+</select>
+
+</section>
+
+
+<main>
+
+<div id="products" class="product-grid"></div>
+
+</main>
+
+
+<!-- Product Modal -->
+
+<div id="modal" class="modal">
+
+<div class="modal-content">
+
+<span id="close">&times;</span>
+
+<img id="modalImg">
+
+<h3 id="modalTitle"></h3>
+
+<p id="modalPrice"></p>
+
+<p id="modalDesc"></p>
+
+<button id="addCartBtn">Add to Cart</button>
+
+</div>
+
+</div>
+
+
+<script src="js/products.js"></script>
+<script src="js/slider.js"></script>
+
+</body>
+</html>
